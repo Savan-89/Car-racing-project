@@ -1,0 +1,152 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    overflow: hidden;
+}
+
+.sky{
+    background-image: url(background.jpg);
+    position: absolute;
+    background-repeat: no repeat;
+    height: 40vh;
+    width: 100%;
+    
+}
+.tree{
+    background-image: url(trees.png);
+    position: absolute;
+    height: 90vh;
+    top:-144px;
+    width: 100%;
+    padding-top: 30px;
+    background-size: cover;
+    
+    
+}
+.track{
+    background-image: url(track.png);
+    background-repeat: repeat-x;
+    position: absolute;
+    
+    height: 30vh;
+    width: 10000000vh; 
+    top: 70vh; 
+    animation: carmove linear 6s infinite;
+}
+.car{
+    background-image: url(car_body.png);
+    background-repeat: no repeat;
+    position: absolute;
+    height: 100px;
+    width: 380px; 
+    bottom: 20px; 
+    background-size: cover;
+    bottom: 30vh;
+    left: 40%;
+    animation: shake linear 3s infinite;
+    
+}
+.wheel1 img{
+    
+    position: relative;
+    width: 77px;
+    top: 42px;
+    left: 42px;
+    animation: wheelrotation linear .6s infinite;
+}
+.wheel2 img {
+    position: relative;
+    width: 77px;
+    left: 236px;
+    top: -39px;
+    animation: wheelrotation linear .6s infinite;
+}
+@keyframes wheelrotation{
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes carmove {
+    100%{
+        transform: translatex(-500vw);
+    }
+    
+}
+@keyframes shake {
+    0%{
+        transform: translateX(-5px);
+
+    }
+    50%{
+        transform: translateX(5px);
+    }
+    100%{
+        transform: translate(-5px);
+    }
+    
+}
+
+@media (max-width:600px) {
+
+    .sky{
+    background-image: url(background.jpg);
+    position: absolute;
+    background-repeat: no repeat;
+    height: 40vh;
+    width: 100%;
+    
+}
+.tree{
+    background-image: url(trees.png);
+    position: absolute;
+    height: 90vh;
+    top:-144px;
+    width: 100%;
+    padding-top: 30px;
+    background-size: cover;
+    
+    
+}
+.track{
+    background-image: url(track.png);
+    background-repeat: repeat-x;
+    position: absolute;
+    
+    height: 30vh;
+    width: 1000000vh; 
+    top: 70vh; 
+    animation: carmove linear 6s infinite;
+}
+.car{
+    background-image: url(car_body.png);
+    background-repeat: no repeat;
+    position: absolute;
+    height: 50px;
+    width: 180px; 
+    bottom: 20px; 
+    background-size: cover;
+    bottom: 30vh;
+    left: 40%;
+    animation: shake linear 3s infinite;
+    
+}
+.wheel1 img{
+    
+    position: relative;
+    width: 38px;
+    top: 18px;
+    left: 20px;
+    animation: wheelrotation linear .6s infinite;
+}
+.wheel2 img {
+    position: relative;
+    width: 35px;
+    left: 110px;
+    top: -21px;
+    animation: wheelrotation linear .6s infinite;
+}
+}
